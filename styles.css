@@ -1753,3 +1753,40 @@ h3 {
     padding-top: 18px;
   }
 }
+
+/* Homepage guide cards */
+.collections .collection-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+.collections .collection-card:hover { transform: translate(-3px); }
+.collections .collection-card:focus-within { outline: 3px solid #9a7441; outline-offset: 3px; }
+.collections .collection-image { min-height: 0; aspect-ratio: 4 / 3; }
+.collections .collection-card:nth-child(1) .collection-image { background-image: url("assets/rings-example-stacking.webp"); }
+.collections .collection-card:nth-child(2) .collection-image { background-image: url("assets/necklaces-guide-hero.webp"); }
+.collections .collection-card:nth-child(3) .collection-image { background-image: url("assets/bracelets-guide-hero.webp") !important; }
+.collections .collection-card:nth-child(4) .collection-image { background-image: url("assets/earrings-guide-hero.webp"); }
+.collections .collection-body { display: flex; flex: 1; flex-direction: column; align-items: flex-start; }
+.collections .collection-body p { flex: 1; margin-bottom: 20px; }
+.collections .collection-body a {
+  position: static;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 50px;
+  padding: 10px 12px;
+  border: 1px solid #9a7441;
+  border-radius: 999px;
+  color: #6e4b25;
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+  text-decoration: none;
+}
+.collections .collection-body a::after { content: ""; position: absolute; inset: 0; }
+.collections .collection-card:hover .collection-body a,
+.collections .collection-body a:focus-visible { background: #6e4b25; color: #fff; }
